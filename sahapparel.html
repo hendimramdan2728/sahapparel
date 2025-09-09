@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Landing Page Bro</title>
+  <style>
+    * {margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth;}
+    body {font-family: Arial, sans-serif; line-height: 1.6; color: #333;}
+    header {position: fixed; top: 0; width: 100%; background: #111; padding: 15px; z-index: 100;}
+    header nav {display: flex; justify-content: center;}
+    header nav a {
+      color: #fff; margin: 0 15px; text-decoration: none; font-weight: bold;
+      transition: color 0.3s;
+    }
+    header nav a:hover {color: #f39c12;}
+
+    section {min-height: 100vh; padding: 100px 20px; display: flex; justify-content: center; align-items: center; flex-direction: column; text-align: center;}
+    #home {background: #f1c40f;}
+    #fitur {background: #1abc9c; color: #fff;}
+    #produk {background: #3498db; color: #fff;}
+    #kontak {background: #9b59b6; color: #fff;}
+
+    h1 {font-size: 3rem; margin-bottom: 20px; animation: fadeIn 1s ease;}
+    p {max-width: 600px; animation: fadeIn 2s ease;}
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(20px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+    .btn {
+      margin-top: 20px; padding: 10px 20px; background: #fff; color: #333;
+      border-radius: 25px; text-decoration: none; font-weight: bold;
+      transition: background 0.3s;
+    }
+    .btn:hover {background: #eee;}
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#fitur">Fitur</a>
+      <a href="#produk">Produk</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+  </header>
+
+  <section id="home">
+    <h1>Selamat Datang</h1>
+    <p>Ini contoh landing page gratis yang bisa kamu custom dengan coding HTML, CSS, dan JS.</p>
+    <a href="#produk" class="btn">Lihat Produk</a>
+  </section>
+
+  <section id="fitur">
+    <h1>Fitur</h1>
+    <p>Landing page ini sudah ada navigasi, animasi smooth, dan bisa kamu kembangkan.</p>
+  </section>
+
+  <section id="produk">
+    <h1>Produk</h1>
+    <p>Tampilkan produk terbaikmu di sini dengan gambar atau deskripsi singkat.</p>
+  </section>
+
+  <section id="kontak">
+    <h1>Kontak</h1>
+    <p>Hubungi kami di email@example.com atau WA +62 812-xxxx-xxxx</p>
+  </section>
+</body>
+</html>
